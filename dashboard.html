@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Disease Prediction System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🏥 AI Disease Predictor</h1>
+            </div>
+            <div class="nav-links">
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="predict.html">Predict</a>
+                <a href="history.html">History</a>
+                <a href="#" id="logoutBtn">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>Welcome, <span id="userName">User</span>!</h2>
+                <p>Your AI-powered health companion</p>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-info">
+                        <h3 id="totalPredictions">0</h3>
+                        <p>Total Predictions</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚠️</div>
+                    <div class="stat-info">
+                        <h3 id="highRiskPredictions">0</h3>
+                        <p>High Risk Cases</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-info">
+                        <h3 id="recentPrediction">None</h3>
+                        <p>Latest Prediction</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-actions">
+                <div class="action-card">
+                    <h3>New Prediction</h3>
+                    <p>Analyze your symptoms using our AI model</p>
+                    <a href="predict.html" class="btn btn-primary">Start Prediction</a>
+                </div>
+                <div class="action-card">
+                    <h3>View History</h3>
+                    <p>Check your past health assessments</p>
+                    <a href="history.html" class="btn btn-secondary">View History</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
